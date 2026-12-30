@@ -1,0 +1,6 @@
+{
+  "name": "Rekber3 — Automated Escrow Web3",
+  "description": "Aplikasi web Automated Escrow Smart Contract berbasis Blockchain Web3 (Polygon Layer 2) untuk trustless settlement dan automasi sengketa transaksi digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
